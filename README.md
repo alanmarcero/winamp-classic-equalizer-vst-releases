@@ -1,0 +1,1 @@
+[Download the latest release](https://github.com/alanmarcero/winamp-classic-equalizer-vst-releases/releases/latest) · [Install with OpenVST Manager](https://github.com/alanmarcero/alan-m-OpenVSTManager-releases/releases/latest)

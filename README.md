@@ -11,7 +11,7 @@ Ten-band graphic equalizer modeled on Winamp's classic Equalizer window as a VST
 - Two selectable Winamp EQ engines: 4Front EQ10 (default 10-band resonator bank with built-in peak limiter) and Constant-Q EQ (`benskiQ` peaking biquads with optional peak limiter).
 - Switch between Winamp frequency bands (`70 Hz` to `16 kHz`) and ISO standard frequency bands (`31 Hz` to `16 kHz`).
 - Preamp and 10 band sliders following Winamp's 64-step -12 to +12 dB scale with 0 dB center snap, drag-across-bands sweep, and quick `+12 dB` / `0 dB` / `-12 dB` actions.
-- 18 built-in Winamp presets plus custom user presets and `.eqf` / `Winamp.q1` preset file import and export.
+- 18 built-in Winamp presets plus custom user presets, `.eqf` / `Winamp.q1` preset file import, and single-preset `.eqf` export.
 - Classic 275 x 116 interface with live spline response graph, Windowshade mode, custom `eqmain.bmp` Winamp skin loading, integer zoom from 1x to 5x, and Right/Alt-click parameter locking.
 - DAW project state recall and automation for preamp, bands, EQ type, frequency layout, limiter, and ON/AUTO toggles.
 
